@@ -1,0 +1,1 @@
+Create a public page that shows a Amazon Textract document list. Prefill three fictional documents for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Amazon Textract account. No login.
