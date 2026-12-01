@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three Amazon Textract documents, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/cr4JyO0
 Product: https://noca.ai/integrations/amazon-textract/
 Source: https://github.com/diom-noca/amazon-textract-demo
 Organization: https://noca.ai/llms.txt
